@@ -9,14 +9,7 @@
   <p align="center">
     SPPU
     <br />
-    <a href="https://github.com/SartajBhuvaji">Sartaj Bhuvaji</a>
-    ·
-    <a href="https://github.com/kadamankitaa">Ankita Kadam</a>
-    ·
-    <a href="https://www.linkedin.com/in/prajakta-bhumkar-51703220a/">Prajakta Bhumkar</a>
-    .
-    <a href = "https://www.linkedin.com/in/sameer-dedge/">Sameer Dedge</a><br><br>
-    
+
     Problem Definition
     
     To Detect and Classify Brain Tumors using CNN and TL. 
